@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/CCI-Service-Call-Reporter/sw.js', { scope: '/CCI-Service-Call-Reporter/' })})}
